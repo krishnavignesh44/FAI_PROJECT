@@ -1,0 +1,21 @@
+{
+  "name": "campusconnect-ai",
+  "version": "1.0.0",
+  "description": "CampusConnect AI - Smart Campus Resource Manager (Foundations of Artificial Intelligence Project, Modules I-IX)",
+  "main": "server/index.js",
+  "scripts": {
+    "seed": "node server/database/seed.js",
+    "server": "node server/index.js",
+    "client": "npm --prefix client run dev",
+    "build": "npm --prefix client run build",
+    "start": "node server/index.js",
+    "test": "node server/tests/ai-and-api.test.js",
+    "dev": "node server/scripts/dev.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2"
+  }
+}
